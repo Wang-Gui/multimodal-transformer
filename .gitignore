@@ -7,3 +7,5 @@ checkpoints/
 dataset_all/
 datasets/
 pretrained_outputs/
+from_scratch_outputs/
+from_scratch_outputs_v1/
